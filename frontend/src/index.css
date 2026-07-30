@@ -1,0 +1,63 @@
+:root {
+  /* Color: "ink & highlighter" palette — a dark reading room, not a cream template */
+  --ink-950: #12131f;
+  --ink-900: #181a2b;
+  --ink-800: #22243a;
+  --ink-700: #34374f;
+  --ink-line: #3d4162;
+  --paper: #edece7;
+  --paper-dim: #b7b6c4;
+  --amber: #f2b84b;
+  --amber-dim: #7a5e26;
+  --teal: #4fd1ae;
+  --coral: #ef6a5f;
+
+  /* Type */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--ink-950);
+  color: var(--paper);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: var(--amber);
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--amber);
+  color: var(--ink-950);
+}
+
+/* Reduced motion respected throughout */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
